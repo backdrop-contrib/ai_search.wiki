@@ -1,5 +1,3 @@
-## AI Search
-
 Help visitors find relevant content even when their query uses different words from the page. AI Search adds semantic search to Backdrop’s Search API. It can also supply matching content to AI search blocks and assistants.
 
 ## Requirements and setup
